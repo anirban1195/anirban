@@ -2,25 +2,48 @@
 layout: default
 ---
 <section class="intro">
-  <h1>Hi, I'm Anirban.</h1>
-  <p>I'm an astronomer and postdoc in Warsaw. I study the faintest things in deep sky images, from weak lensing around galaxy clusters to dwarf galaxies that pipelines miss. This is where I write about data, code, telescopes and whatever else I'm curious about.</p>
-  <p class="intro-links">
-    <a href="{{ '/about/' | relative_url }}">About me</a>
-    <a href="https://github.com/{{ site.github_username }}">GitHub</a>
-  </p>
+  <h1>Anirban Dutta</h1>
+  <p class="byline">Astronomer. Postdoc at NCBJ, Warsaw, in the <a href="https://barely-visible.ncbj.gov.pl/">Barely-Visible</a> group.</p>
+  <p>I study the faintest things in deep sky images, from weak lensing around galaxy clusters to dwarf galaxies that software misses. This is where I write about data, code, telescopes and whatever else I'm curious about.</p>
+</section>
+
+<section class="current">
+  <h2 class="label">Working on now</h2>
+  <div class="current-grid">
+    <a class="current-fig" href="{{ '/work/' | relative_url }}"><img src="{{ '/images/lsb/ml_comparison.png' | relative_url }}" alt="Scatter of three neural network models' measurements of faint galaxies versus surface brightness"></a>
+    <div>
+      <h3>Can neural networks measure faint galaxies?</h3>
+      <p>I'm comparing two large pretrained models, AION-1 and Zoobot, against a much smaller network called GaLNet. The task is to recover the size, shape and brightness of low surface brightness galaxies. The plot shows how the scatter grows as the galaxies get fainter.</p>
+      <p class="note">Early results; they may change.</p>
+      <p><a href="{{ '/work/' | relative_url }}">More of my work &rarr;</a></p>
+    </div>
+  </div>
+
+  <div class="current-grid second">
+    <div>
+      <h3>What does LSST miss that Euclid sees?</h3>
+      <p>I took a deep Euclid image of the Perseus cluster and simulated what LSST would see of the same sky. Then I checked how many dwarf galaxies the standard detection software finds in each. Faint, extended dwarfs are the ones that get lost in the ground-based image.</p>
+      <p class="note">Under revision.</p>
+      <p><a href="{{ '/work/#euclid-vs-lsst' | relative_url }}">See the comparison &rarr;</a></p>
+    </div>
+    <a class="current-fig cutout-trio" href="{{ '/work/#euclid-vs-lsst' | relative_url }}">
+      <img src="{{ '/images/lsb/cutout_1.png' | relative_url }}" alt="A dwarf galaxy in Euclid (left) and in the simulated LSST image (right)">
+      <img src="{{ '/images/lsb/cutout_3.png' | relative_url }}" alt="A second dwarf galaxy in Euclid (left) and simulated LSST (right)">
+    </a>
+  </div>
 </section>
 
 <section>
-  <h2 class="section-label">Posts</h2>
+  <h2 class="label">Writing</h2>
   <ul class="post-list">
     {% for post in site.posts %}
-    <li class="post-card">
+    <li>
       <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
-      <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
-      {% if post.excerpt %}<p>{{ post.excerpt | strip_html | strip | truncatewords: 32 }}</p>{% endif %}
-      {% if post.tags.size > 0 %}
-      <ul class="tags">{% for tag in post.tags %}<li>{{ tag }}</li>{% endfor %}</ul>
-      {% endif %}
+      <div>
+        <a class="post-title" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+        {% if post.excerpt %}<p>{{ post.excerpt | strip_html | strip | truncatewords: 32 }}</p>{% endif %}
+        {% if post.tags.size > 0 %}<span class="tags">{{ post.tags | join: ", " }}</span>{% endif %}
+      </div>
     </li>
     {% endfor %}
   </ul>

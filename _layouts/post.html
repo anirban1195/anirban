@@ -9,7 +9,7 @@ layout: default
       &middot; {{ content | number_of_words | divided_by: 200 | plus: 1 }} min read
     </p>
     {% if page.tags.size > 0 %}
-    <ul class="tags">{% for tag in page.tags %}<li>{{ tag }}</li>{% endfor %}</ul>
+    <p class="tags">{{ page.tags | join: ", " }}</p>
     {% endif %}
   </header>
   <div class="post-content">

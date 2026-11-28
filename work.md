@@ -1,15 +1,17 @@
 ---
 layout: page
-title: Gallery
-permalink: /gallery/
+title: My work
+permalink: /work/
 ---
 
-Figures and images from my research.
+Projects and figures from my research, starting with what I'm working on now.
 
-## Weak lensing around galaxy clusters
+## Neural networks for faint galaxies (current project)
 
-<img class="figure" src="{{ '/images/research/a115_lensing.png' | relative_url }}" alt="Weak lensing significance contours over galaxy number density in Abell 115" loading="lazy">
-<p class="caption">Abell 115. Blue contours show where weak lensing detects mass. The color map shows the density of galaxies. Lensing picks up galaxy groups and filaments around the cluster. From <a href="{{ '/about/#publications' | relative_url }}">Dutta et al. 2025</a>.</p>
+I'm testing how well three neural networks measure the size, shape and brightness of low surface brightness galaxies: two large pretrained models (AION-1 and Zoobot) and a much smaller network (GaLNet). Lower is better. This is early work, and the results may change.
+
+<img class="figure" src="{{ '/images/lsb/ml_comparison.png' | relative_url }}" alt="Scatter of AION-1, GaLNet and Zoobot measurements versus surface brightness" loading="lazy">
+<p class="caption">Scatter (NMAD) of each model's recovered radius, S&eacute;rsic index, axis ratio and magnitude versus surface brightness.</p>
 
 ## Euclid vs. LSST
 
@@ -25,12 +27,10 @@ To see how well detection software copes with ground-based data, I simulated LSS
 </div>
 <p class="caption">Six dwarf galaxies in Perseus, 20&Prime; across. Left of each pair: Euclid. Right: simulated LSST.</p>
 
-## Machine learning on faint galaxies
+## Weak lensing around galaxy clusters
 
-I'm also testing how well three neural networks measure the size, shape and brightness of low surface brightness galaxies: two large pretrained models (AION-1 and Zoobot) and a much smaller network (GaLNet). Lower is better. This is early work, and the results may change.
-
-<img class="figure" src="{{ '/images/lsb/ml_comparison.png' | relative_url }}" alt="Scatter of AION-1, GaLNet and Zoobot measurements versus surface brightness" loading="lazy">
-<p class="caption">Scatter (NMAD) of each model's recovered radius, S&eacute;rsic index, axis ratio and magnitude versus surface brightness.</p>
+<img class="figure" src="{{ '/images/research/a115_lensing.png' | relative_url }}" alt="Weak lensing significance contours over galaxy number density in Abell 115" loading="lazy">
+<p class="caption">Abell 115. Blue contours show where weak lensing detects mass. The color map shows the density of galaxies. Lensing picks up galaxy groups and filaments around the cluster. From <a href="{{ '/about/#publications' | relative_url }}">Dutta et al. 2025</a>.</p>
 
 ## Telescope images
 
