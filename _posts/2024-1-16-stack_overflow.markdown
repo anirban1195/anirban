@@ -2,6 +2,8 @@
 layout: post
 title:  "Does FAANG care about degrees?"
 date:   2024-1-16 10:00:00 -0600
+tags: [data, python, career]
+excerpt: "Digging into the 2019 Stack Overflow survey to see whether FAANG employers care about degrees."
 categories: 10 Min Read
 ---
 A few weeks ago I decided to play around with the survey results of stack overflow. I pickup the 2019 dataset since it was last one before the pandemic. The datast can be found [here](https://insights.stackoverflow.com/survey). Things in the tech sector has been a bit crazy since then, and I would like to avoid those effects. A comparison of those sets would nevertheless be interesting in their own right. Anyway lets have a load up the data and have a look 

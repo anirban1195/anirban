@@ -2,6 +2,8 @@
 layout: post
 title:  "Visualizing the Universe with VTK(Part 1)"
 date:   2020-05-10 10:00:00 -0600
+tags: [python, visualization]
+excerpt: "A tour of VTK's pipeline approach, using it to volume-render dark matter from a cosmological simulation."
 categories: 10 Min Read
 ---
 Last semester, I started worked with VTK (The Visualization Toolkit) for a course (CS530) and learnt some cool visualization methods. VTK makes visualization very simple by using a pipeline approach. Most VTK codes can be broadly broken down to 5 components. 

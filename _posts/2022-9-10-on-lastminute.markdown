@@ -2,6 +2,8 @@
 layout: post
 title:  "On the “last minute” mentality of human nature"
 date:   2022-9-10 10:00:00 -0600
+tags: [data, essay]
+excerpt: "Data that backs up an old suspicion: work expands to fill whatever time the deadline allows."
 categories: jekyll update
 ---
 I have notice for quite some time now, that most people tend to complete/do things just before the deadline. Recently I gathered some data that confirms this. I am not sure why this happens. I know from personal experience that HWs (especially GR and J.D.Jackson, but most others as well) will inflate to take up the entire time you assign to them. For example, if you decide to spend a 10 hours at most on the HW, then the HW will be completed within 10 hours. But if you decide to spend 2 days on it, then the HW will roughly take 2 days. This is only true for reasonable limits 

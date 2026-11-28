@@ -1,0 +1,27 @@
+---
+layout: default
+---
+<section class="intro">
+  <h1>Hi, I'm Anirban.</h1>
+  <p>I'm an astronomer and postdoc in Warsaw. I study the faintest things in deep sky images, from weak lensing around galaxy clusters to dwarf galaxies that pipelines miss. This is where I write about data, code, telescopes and whatever else I'm curious about.</p>
+  <p class="intro-links">
+    <a href="{{ '/about/' | relative_url }}">About me</a>
+    <a href="https://github.com/{{ site.github_username }}">GitHub</a>
+  </p>
+</section>
+
+<section>
+  <h2 class="section-label">Posts</h2>
+  <ul class="post-list">
+    {% for post in site.posts %}
+    <li class="post-card">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+      <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+      {% if post.excerpt %}<p>{{ post.excerpt | strip_html | strip | truncatewords: 32 }}</p>{% endif %}
+      {% if post.tags.size > 0 %}
+      <ul class="tags">{% for tag in post.tags %}<li>{{ tag }}</li>{% endfor %}</ul>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>

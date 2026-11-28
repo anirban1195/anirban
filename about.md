@@ -4,29 +4,24 @@ title: About
 permalink: /about/
 ---
 
-I am a recent PhD graduate from Purdue University. My research focuses on galaxy clusters, large-scale structures, and their study using multi-wavelength analysis. More recently, I have begun applying machine learning (ML) methods to these topics. 
+I'm a postdoctoral researcher at the [National Centre for Nuclear Research](https://www.ncbj.gov.pl/en) (NCBJ) in Warsaw. I did my PhD in astrophysics at Purdue University with John Peterson, working on weak lensing of galaxy clusters.
+
+## Research
+
+I'm interested in the faint end of astronomical images: sources buried in noise, and the ones our software never finds.
+
+- At Purdue, I worked on measuring galaxies that are too faint to see in any single exposure, and used those measurements to map dark matter around galaxy clusters.
+- Now I test how well detection software performs on deep images from Euclid and LSST, using simulated skies, and I'm exploring whether machine learning can recover more of the faint galaxies.
+
+Some figures from this work are in the [Gallery]({{ '/gallery/' | relative_url }}).
 
 When I'm not doing research, I enjoy playing with interesting data, painting, and tennis.
 
-A part of our research involves making cool images. Here are a few from the WIYN telescope and the UVIT instrument:
+<h2 id="publications">Selected publications</h2>
 
+- Dutta, Peterson, Sembroski, "Forced Measurement of Astronomical Sources at low Signal to Noise", *The Astronomical Journal* 168 (2024). [arXiv:2405.12212](https://arxiv.org/abs/2405.12212)
+- Dutta, Peterson, Rose et al., "Weak Lensing analysis of Abell 2390 using short exposures", *The Astrophysical Journal* 977 (2024)
+- Dutta, Peterson, Cianfaglione et al., "Weak lensing analysis of A115, A2219 and A2261: Detection of galaxy groups and filaments around clusters", *PASP* 137 (2025)
+- Dutta, Durkalec, Junais et al., "Dwarf galaxy detection biases in Euclid and LSST simulated images", under revision in *A&A*
 
-![Abell 2390]({{site.url}}{{site.baseurl}}/images/about_images/a2390_center.png)
-*The galaxy cluster Abell 2390. This deep image from WIYN reaches a limiting magnitude of r ~ 27.*
-
-![Abell 2390_wide]({{site.url}}{{site.baseurl}}/images/about_images/a2390_wide.png)
-*The wide filed containing Abell 2390*
-
-![NGC 2336]({{site.url}}{{site.baseurl}}/images/header_img.png)
-*The galaxy NGC 2336, viewed by the UVIT instrument. This was one of the very first images used for its performance verification. (Familiar readers might remember it as dataset 1191!)*
-
-
-You can find my codes at
-[GitHub:](https://github.com/anirban1195)
-
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
-
-
-[jekyll-organization]: https://github.com/jekyll
+My full list is on [Google Scholar](https://scholar.google.com/citations?user=GzC0W_QAAAAJ&hl=en) and my code is on [GitHub](https://github.com/anirban1195).

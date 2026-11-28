@@ -2,6 +2,8 @@
 layout: post
 title:  "Working with UVIT"
 date:   2019-12-16 10:00:00 -0600
+tags: [astronomy, data-processing]
+excerpt: "Building a pipeline that turns raw UVIT photon lists into images, and how drift and jitter are corrected."
 categories: jekyll update
 ---
 UVIT is an Ultra Violet telescope on board ASTROSAT. It stands for Ultra Violet Imaging Telescope and is made up of 3 separate telescopes. Here I will mainly talk about the data processing pipeline. The raw data is processed by ISSDAC and the result is a Level 1 data file. The Level 1 data files contain all the necessary information to make the final image (which is done by the Level 2 pipeline). The basic philosophy is this. We have a list of photons and the time and position of their detection. If we simply plot the positions of the photons we should get the image. There is a small problem though. The position of each photon is in detector coordinates and telescope moves during observation. If we can somehow correct for this movement (also called drift and jitter), we should get our image and that is pretty much the basic framework. the pipeline. Now that we have the big picture lets dive in deeper. 
